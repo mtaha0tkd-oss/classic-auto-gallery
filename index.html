@@ -1,51 +1,229 @@
+
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#111111">
-<title>نمایشگاه خودرو کلاسیک | CLASSIC</title>
+<meta name="theme-color" content="#090909">
+<meta name="description" content="نمایشگاه خودرو کلاسیک؛ خرید و فروش خودرو و حواله، نقد و اقساط در بیرجند.">
+<title>CLASSIC | نمایشگاه خودرو کلاسیک</title>
 <style>
-:root{--gold:#d8b568;--bg:#101010;--panel:#1b1b1b;--muted:#c8c0af}
+:root{
+  --gold:#d8b568;
+  --gold2:#f2d99c;
+  --bg:#090909;
+  --panel:#171717;
+  --muted:#bcb3a2;
+}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(circle at top,#292319 0,#101010 48%);color:#fff;font-family:Tahoma,Arial,sans-serif;min-height:100vh;padding:28px 16px}
-main{width:min(100%,480px);margin:0 auto}
-.card{background:rgba(22,22,22,.96);border:1px solid rgba(216,181,104,.45);border-radius:24px;padding:28px 22px;box-shadow:0 18px 60px #0008}
-.logo{width:76px;height:76px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;color:var(--gold);font-size:30px;font-weight:bold}
-h1{text-align:center;color:var(--gold);font-size:29px;letter-spacing:2px;margin:8px 0}
-.sub{text-align:center;color:#eee;margin:0 0 8px;font-size:15px}
-.tag{text-align:center;color:var(--muted);font-size:13px;line-height:2;margin:0 0 24px}
-.links{display:grid;gap:11px}
-a.btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;background:linear-gradient(110deg,#292929,#202020);border:1px solid #55472d;color:#fff;padding:15px 14px;border-radius:13px;font-size:15px;font-weight:bold;transition:.15s}
-a.btn:active{transform:scale(.99)}
-a.btn.primary{background:linear-gradient(110deg,#d8b568,#a7833d);color:#17130b;border:0}
-.info{margin-top:22px;border-top:1px solid #51452f;padding-top:18px;text-align:center;line-height:2;color:#eee;font-size:13px}
+body{
+  margin:0;
+  min-height:100vh;
+  padding:22px 15px;
+  color:#fff;
+  font-family:Tahoma,Arial,sans-serif;
+  background:
+    radial-gradient(ellipse at 50% 0%,#4a3820 0,transparent 42%),
+    #090909;
+}
+main{width:min(100%,480px);margin:auto}
+.card{
+  overflow:hidden;
+  border:1px solid #806638;
+  border-radius:25px;
+  background:linear-gradient(160deg,#1d1b17,#111);
+  box-shadow:0 20px 65px #000b;
+}
+.hero{
+  text-align:center;
+  padding:38px 20px 27px;
+  border-bottom:1px solid #5b492b;
+  background:radial-gradient(ellipse at 50% 100%,#72532633,transparent 65%);
+}
+.brand-line{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:4px;
+  margin-bottom:13px;
+}
+.brand-line:before,.brand-line:after{
+  content:"";
+  width:35px;
+  height:1px;
+  background:var(--gold);
+}
+.brand{
+  color:var(--gold2);
+  font-family:Georgia,serif;
+  font-size:clamp(39px,12vw,55px);
+  letter-spacing:4px;
+  font-weight:normal;
+  text-shadow:0 3px 25px #d8b56840;
+  margin:0;
+}
+.brand-sub{
+  direction:ltr;
+  color:var(--gold);
+  letter-spacing:7px;
+  font-size:10px;
+  margin:9px 0 20px;
+}
+.persian-name{
+  font-size:15px;
+  color:#fff;
+  margin:0 0 10px;
+}
+.tag{
+  color:var(--muted);
+  font-size:12px;
+  line-height:2;
+  margin:0;
+}
+.services{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:9px;
+  padding:20px 19px 8px;
+}
+.service{
+  text-align:center;
+  border:1px solid #514329;
+  background:#211e18;
+  border-radius:12px;
+  padding:12px 5px;
+  color:#e7d4a9;
+  font-size:12px;
+}
+.section-title{
+  color:var(--gold);
+  font-size:13px;
+  text-align:center;
+  margin:23px 0 14px;
+}
+.links{
+  display:grid;
+  gap:10px;
+  padding:0 19px;
+}
+a.btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:49px;
+  text-decoration:none;
+  color:#f5f0e5;
+  background:linear-gradient(110deg,#292929,#1c1c1c);
+  border:1px solid #57472c;
+  border-radius:13px;
+  font-size:13px;
+  font-weight:bold;
+  transition:transform .18s,border-color .18s;
+}
+a.btn:active{transform:scale(.97)}
+a.btn.primary{
+  color:#17120a;
+  border:0;
+  background:linear-gradient(110deg,#f0d494,#b78c45);
+}
+a.btn .symbol{
+  color:var(--gold);
+  font-size:17px;
+}
+a.btn.primary .symbol{color:#241b0b}
+.info{
+  margin:23px 19px 0;
+  padding:19px 10px;
+  text-align:center;
+  line-height:2.1;
+  border-top:1px solid #514329;
+  background:#ffffff05;
+  border-radius:0 0 13px 13px;
+  color:#ddd;
+  font-size:12px;
+}
 .info strong{color:var(--gold)}
-.phone{display:inline-block;color:var(--gold);font-weight:bold;text-decoration:none;font-size:18px;direction:ltr;margin-top:3px}
-footer{text-align:center;color:#a79c86;font-size:11px;margin:18px 0 0}
+.phone{
+  display:inline-block;
+  direction:ltr;
+  color:var(--gold2);
+  text-decoration:none;
+  font-size:19px;
+  font-weight:bold;
+  margin-top:5px;
+}
+footer{
+  text-align:center;
+  color:#94866c;
+  font-size:10px;
+  letter-spacing:3px;
+  padding:19px 10px;
+}
 </style>
 </head>
 <body>
 <main>
 <section class="card">
-  <div class="logo">C</div>
-  <h1>CLASSIC</h1>
-  <p class="sub">نمایشگاه خودرو کلاسیک</p>
-  <p class="tag">خرید و فروش خودرو و حواله<br>نقد و اقساط</p>
-  <nav class="links" aria-label="راه‌های ارتباطی">
-    <a class="btn primary" href="https://www.instagram.com/autooclassic" target="_blank" rel="noopener">📸 اینستاگرام کلاسیک</a>
-    <a class="btn" href="https://t.me/autoo_Classic" target="_blank" rel="noopener">✈️ تلگرام کلاسیک</a>
-    <a class="btn" href="https://eitaa.com/AutooClassic" target="_blank" rel="noopener">💬 ایتا کلاسیک</a>
-    <a class="btn" href="https://ble.ir/AutooClassic" target="_blank" rel="noopener">💬 بله کلاسیک</a>
-    <a class="btn" href="https://wa.me/989151614924" target="_blank" rel="noopener">🟢 ارتباط در واتساپ</a>
-    <a class="btn" href="https://nshn.ir/44Qbov58pJs0dN" target="_blank" rel="noopener">📍 مسیریابی تا نمایشگاه</a>
-    <a class="btn" href="tel:+989151614924">☎️ تماس با نمایشگاه</a>
+
+  <header class="hero">
+    <div class="brand-line">PREMIUM AUTOMOTIVE</div>
+    <h1 class="brand">CLASSIC</h1>
+    <div class="brand-sub">AUTO GALLERY</div>
+    <p class="persian-name">نمایشگاه خودرو کلاسیک</p>
+    <p class="tag">انتخابی مطمئن برای خرید و فروش خودرو<br>تجربه‌ای متفاوت در معاملات خودرو</p>
+  </header>
+
+  <section class="services" aria-label="خدمات نمایشگاه">
+    <div class="service">خرید خودرو</div>
+    <div class="service">فروش خودرو</div>
+    <div class="service">خرید و فروش حواله</div>
+    <div class="service">معاملات نقد و اقساط</div>
+  </section>
+
+  <h2 class="section-title">راه‌های ارتباط با ما</h2>
+
+  <nav class="links" aria-label="شبکه‌های اجتماعی">
+    <a class="btn primary" href="https://www.instagram.com/autooclassic" target="_blank" rel="noopener">
+      <span class="symbol">◎</span> اینستاگرام کلاسیک
+    </a>
+    <a class="btn" href="https://t.me/autoo_Classic" target="_blank" rel="noopener">
+      <span class="symbol">✈</span> تلگرام کلاسیک
+    </a>
+    <a class="btn" href="https://eitaa.com/AutooClassic" target="_blank" rel="noopener">
+      <span class="symbol">◈</span> ایتا کلاسیک
+    </a>
+    <a class="btn" href="https://ble.ir/AutooClassic" target="_blank" rel="noopener">
+      <span class="symbol">◈</span> بله کلاسیک
+    </a>
+    <a class="btn" href="https://wa.me/989151614924" target="_blank" rel="noopener">
+      <span class="symbol">◉</span> ارتباط در واتساپ
+    </a>
+    <a class="btn" href="https://nshn.ir/44Qbov58pJs0dN" target="_blank" rel="noopener">
+      <span class="symbol">⌖</span> مسیریابی تا نمایشگاه
+    </a>
+    <a class="btn" href="tel:+989151614924">
+      <span class="symbol">☎</span> تماس با نمایشگاه
+    </a>
   </nav>
-  <div class="info">
+
+  <section class="info">
     <strong>آدرس نمایشگاه</strong><br>
-    خراسان جنوبی، بیرجند، بلوار توحید، بین توحید ۱۸ و ۲۰<br>
+    خراسان جنوبی، بیرجند، بلوار توحید<br>
+    بین توحید ۱۸ و ۲۰
+    <br>
     <a class="phone" href="tel:+989151614924">0915 161 4924</a>
-  </div>
+  </section>
+
+  <footer>CLASSIC AUTO GALLERY</footer>
+</section>
+</main>
+</body>
+</html>
+
 </section>
 <footer>CLASSIC AUTO GALLERY</footer>
 </main>
