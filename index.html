@@ -8,70 +8,7 @@
 <meta name="description" content="نمایشگاه خودرو کلاسیک؛ خرید و فروش خودرو و حواله، نقد و اقساط در بیرجند.">
 <title>CLASSIC | نمایشگاه خودرو کلاسیک</title>
 
-/* Luxury Button Effects */
 
-a.btn{
-  position:relative;
-  overflow:hidden;
-  transition:
-    transform .25s ease,
-    box-shadow .25s ease,
-    border-color .25s ease,
-    background .25s ease;
-  -webkit-tap-highlight-color:transparent;
-}
-
-a.btn::before{
-  content:"";
-  position:absolute;
-  top:0;
-  left:-110%;
-  width:55%;
-  height:100%;
-  background:linear-gradient(
-    110deg,
-    transparent,
-    #ffffff25,
-    transparent
-  );
-  transform:skewX(-20deg);
-  transition:left .55s ease;
-  pointer-events:none;
-}
-
-a.btn:active{
-  transform:scale(.975);
-  border-color:#e4c47d;
-  box-shadow:0 0 16px #d8b56845;
-}
-
-a.btn:active::before{
-  left:140%;
-}
-
-a.btn.primary{
-  box-shadow:0 4px 18px #d8b56825;
-}
-
-a.btn.primary:active{
-  box-shadow:0 0 22px #d8b56875;
-}
-
-a.btn:focus-visible{
-  outline:2px solid var(--gold);
-  outline-offset:3px;
-}
-
-@media(hover:hover){
-  a.btn:hover{
-    border-color:var(--gold);
-    box-shadow:0 0 15px #d8b56830;
-    transform:translateY(-2px);
-  }
-  a.btn:hover::before{
-    left:140%;
-  }
-}
 <style>
 :root{
   --gold:#d8b568;
@@ -289,8 +226,3 @@ footer{
 </body>
 </html>
 
-</section>
-<footer>CLASSIC AUTO GALLERY</footer>
-</main>
-</body>
-</html>
